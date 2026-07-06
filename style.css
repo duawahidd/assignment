@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+}
+
+/* Header */
+
+header{
+    width:100%;
+    height:65px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 45px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size:28px;
+    color:#555;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    color:#555;
+    margin:0 12px;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#2487ce;
+}
+
+.btn1{
+    background:#2487ce;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:5px;
+    margin-left:15px;
+    cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:70px 20px 50px;
+}
+
+.hero h1{
+    font-size:46px;
+    color:#124265;
+    line-height:55px;
+}
+
+.hero p{
+    color:gray;
+    font-size:18px;
+    margin-top:18px;
+}
+
+.btn2{
+    margin-top:25px;
+    background:#2487ce;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Cards */
+
+.cards{
+    width:88%;
+    margin:20px auto 40px;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.card{
+    width:24%;
+    background:white;
+    padding:25px 20px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.card i{
+    font-size:36px;
+    color:#2487ce;
+}
+
+.card h3{
+    margin:15px 0;
+    color:#124265;
+    font-size:20px;
+}
+
+.card p{
+    color:#666;
+    font-size:14px;
+    line-height:22px;
+}
